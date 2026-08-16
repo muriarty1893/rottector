@@ -4,4 +4,4 @@ Rottector is a YOLOv8-based computer vision project that detects fruits in image
 
 <a href="https://gopaktr.com/sendrequest_receiverequest.html">live preview</a>
 
-![Poster Screenshot](poster_ss.png)
+![Poster Screenshot](poster_ss)
